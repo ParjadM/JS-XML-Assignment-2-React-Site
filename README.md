@@ -1,12 +1,19 @@
-# React + Vite
+# JS/XML Assignment 2: React Site
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
+## this is the link to the site
+### [Assignment 2: React Site, Link](https://js-xml-assignment-2-react-site-sigma.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## With Admin Page here: 
+### [Admin Page Link](https://assignment-1-portfolio-admin-3.onrender.com/)
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Info
+
+* Simply, go to Admin page add projects or skills and you would be able to see it in Assignment 2: React Site
+
+* Images are static, because in admin page you don't upload images.
+
+* This was build using Vite, This project was first attempt at creating an admin page separately than main site.
+
+* Best Practice was done building this website, hope all is well.
