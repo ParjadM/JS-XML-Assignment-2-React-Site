@@ -1,0 +1,42 @@
+.siteHeader {
+    background-color: #FFF0C4;
+    border-bottom: 2px solid #660B05;
+     padding: 15px 30px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+ .headerContainer {
+    display: flex;
+     justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+ .logo {
+    font-size: 1.5rem;
+     font-weight: bold;
+    color: #3E0C03; 
+}
+
+ .mainNav ul {
+    list-style: none;
+    margin: 0;
+     padding: 0;
+    display: flex;
+    gap: 25px;
+}
+
+ .mainNav a {
+    text-decoration: none;
+    color: #660B05;
+     font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+
+ .mainNav a:hover {
+     color: #8C1007;
+}

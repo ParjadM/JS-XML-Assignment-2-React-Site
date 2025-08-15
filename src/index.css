@@ -1,0 +1,29 @@
+/* Add this to the top of your main CSS file */
+:root {
+  --bgColor: #FFF0C4;
+  --textColor: #3E0703;
+  --primaryAccent: #8C1007;
+  --secondaryAccent: #660B05;
+
+  --sectionPadding: 60px 20px;
+  --cardBorderRadius: 8px;
+  --sectionHeaderSize: 2.5rem;
+  --maxWidth: 1200px;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--bgColor);
+  color: var(--textColor);
+}
+
+.appContainer {
+  max-width: var(--maxWidth);
+  margin: 0 auto;
+  padding: 20px;
+}

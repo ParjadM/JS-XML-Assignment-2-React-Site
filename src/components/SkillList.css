@@ -1,0 +1,44 @@
+.skillListSection {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #3E0703; 
+    color: #FFF0C4;
+}
+
+
+ .skillListSection h2 {
+    font-size: 2.5rem;
+    color: #FFF0C4;
+    margin-bottom: 40px;
+}
+
+ 
+    .skillGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+
+.skillCard {
+    background-color: #660B05;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #8C1007;
+    text-align: center;
+}
+
+    .skillName {
+    font-size: 1.5rem;
+    margin: 0 0 10px 0;
+    color: #FFF0C4;
+}
+
+
+    .skillLevel, .skillTech {
+    margin: 5px 0 0 0;
+    color: #FFF0C4;
+    opacity: 0.9;
+}

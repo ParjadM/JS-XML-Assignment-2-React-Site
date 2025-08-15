@@ -1,0 +1,20 @@
+.projectListSection {
+    padding: 60px 20px; 
+    text-align: center;
+    background-color: #FFF0C4; 
+}
+
+
+.projectListSection h2 {
+    font-size: 2.5rem;
+    color: #3E0703; 
+    margin-bottom: 40px;
+}
+
+ .projectGrid {
+    display: grid;
+     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}

@@ -1,0 +1,79 @@
+.contactSection {
+    padding: 60px 20px;
+    background-color: #FFF0C4;
+    text-align: center;
+}
+
+
+.contactContainer {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+  .contactSection h2 {
+    font-size: 2.5rem;
+     color: #3E0703; 
+    margin-bottom: 20px;
+}
+
+ .contactIntro {
+   font-size: 1.1rem;
+    color: #660B05; 
+    margin-bottom: 30px;
+}
+
+ .emailLink {
+    display: inline-block;
+    font-size: 1.2rem;
+     font-weight: bold;
+    color: #8C1007;
+    text-decoration: none;
+     margin-bottom: 40px;
+    transition: color 0.3s ease;
+}
+
+
+
+.emailLink:hover {
+    color: #3E0703;
+}
+
+
+
+.contactForm {
+    display: flex;
+     flex-direction: column;
+    gap: 15px;
+}
+
+.contactForm input, .contactForm textarea {
+    width: 100%;
+    padding: 12px;
+     border-radius: 5px;
+    border: 1px solid #660B05;
+    background-color: #FFF0C4;
+     color: #3E0703;
+    font-size: 1rem;
+}
+
+.contactForm input::placeholder, .contactForm textarea::placeholder {
+     color: #660B05;
+    opacity: 0.7;
+}
+
+
+.submitButton {
+    padding: 12px 20px;
+     background-color: #8C1007;
+    color: #FFF0C4;
+     border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    font-weight: bold;
+     cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submitButton:hover {
+    background-color: #660B05;
+}
